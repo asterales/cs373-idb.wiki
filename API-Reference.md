@@ -11,11 +11,11 @@ This section provides documentation for the RESTful API.
 
 
 # Regions
-Create
-List
-Get
-Update
-Remove
+* [Create](https://github.com/asterales/cs373-idb/wiki/Region-API-Reference#create)
+* [List](https://github.com/asterales/cs373-idb/wiki/Region-API-Reference#list)
+* [Get](https://github.com/asterales/cs373-idb/wiki/Region-API-Reference#get)
+* [Update](https://github.com/asterales/cs373-idb/wiki/Region-API-Reference#update)
+* [Remove](https://github.com/asterales/cs373-idb/wiki/Region-API-Reference#remove)
 
 # Languages
 Create
