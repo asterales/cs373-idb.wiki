@@ -1,1 +1,8 @@
-Welcome to the cs373-idb wiki!
+# Welcome the Internet Country Database!
+
+## Group Name - SWEography:
+* Nathan Bain
+* Alissa Hall
+* Stormy Emery
+* Brent Hays
+* Michael Chin
