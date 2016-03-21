@@ -36,9 +36,8 @@ The create method expects a JSON formatted request body following this example f
 
 <table>
 <tr><td>Expected Status Code</td><td>201</td></tr>
-<tr><td>Location Header</td><td>/country/<country_id></td></tr>
+<tr><td>Location Header</td><td>/country/{country_id}</td></tr>
 </table>
-
 The response will be a JSON formatted object following this example format:
 
                 {
