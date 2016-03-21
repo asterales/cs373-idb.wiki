@@ -7,3 +7,6 @@
 * SQLalchemy
 
 # Embedding Media Services
+
+Flag API
+http://www.geognos.com/geo/en/world-countries-API.html
