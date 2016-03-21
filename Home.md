@@ -1,6 +1,6 @@
-## Project Name - Internet Country Database
+### Project Name - Internet Country Database
 
-## Group - SWEography:
+### Group - SWEography:
 * Nathan Bain
 * Alissa Hall
 * Stormy Emery
