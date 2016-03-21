@@ -3,7 +3,11 @@
 This section provides documentation for the RESTful API. 
 
 # Countries
-Create
+## Create
+| Resource URI         | /country |
+| Method               | post     |
+| Success Status Code  | 201      | 
+
 List
 Get
 Update
