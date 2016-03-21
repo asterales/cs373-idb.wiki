@@ -64,17 +64,46 @@ The response will be a JSON formatted object following this example format:
 ## List
 ### Request
 <table>
-<tr><td>Expected Status Code</td><td>201</td></tr>
-<tr><td>Location Header</td><td>/country</td></tr>
-<tr><td>Optional Parameters</td>
-<td>
+<tr><td>Resource URI</td><td>/country</td></tr>
+<tr><td>Method</td><td>GET</td></tr>
+</table>
+#### Optional Parameters
+The following optional parameters can be specified to narrow down the list of countries:
 * id (integer)
 * region_id (integer)
-* currency_id (integer)
 * language_id (integer)
-</td>
-</tr>
+* currency_id (integer)
+
+### Response
+
+<table>
+<tr><td>Expected Status Code</td><td>200</td></tr>
 </table>
+
+Example format:
+
+         [
+            {
+                "id": 1,
+                "name": "United States of America",
+                "lat": 38,
+                "lng": -97,
+                "region": "Americas",
+                "population": 321645000,
+                "languages": [
+                    "en"
+                ],
+                "currencies": [
+                    "USD",
+                    "USN",
+                    "USS"
+                ],
+                "borders": [
+                    "CAN",
+                    "MEX"
+                ]
+            }
+        ]
 
 Get
 Update
