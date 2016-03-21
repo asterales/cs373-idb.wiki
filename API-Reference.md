@@ -18,15 +18,15 @@ This section provides documentation for the RESTful API.
 * [Remove](https://github.com/asterales/cs373-idb/wiki/Region-API-Reference#remove)
 
 # Languages
-Create
-List
-Get
-Update
-Remove
+* [Create](https://github.com/asterales/cs373-idb/wiki/Language-API-Reference#create)
+* [List](https://github.com/asterales/cs373-idb/wiki/Language-API-Reference#list)
+* [Get](https://github.com/asterales/cs373-idb/wiki/Language-API-Reference#get)
+* [Update](https://github.com/asterales/cs373-idb/wiki/Language-API-Reference#update)
+* [Remove](https://github.com/asterales/cs373-idb/wiki/Language-API-Reference#remove)
 
 # Currency
-Create
-List
-Get
-Update
-Remove
+* [Create](https://github.com/asterales/cs373-idb/wiki/Currency-API-Reference#create)
+* [List](https://github.com/asterales/cs373-idb/wiki/Currency-API-Reference#list)
+* [Get](https://github.com/asterales/cs373-idb/wiki/Currency-API-Reference#get)
+* [Update](https://github.com/asterales/cs373-idb/wiki/Currency-API-Reference#update)
+* [Remove](https://github.com/asterales/cs373-idb/wiki/Currency-API-Reference#remove)
