@@ -7,9 +7,9 @@
 </table>
 The create method expects a JSON formatted request body following this example format:
 
-       {
+`        {
             "name": "Americas"
-        }
+        }  `
 
 ## Response
 
