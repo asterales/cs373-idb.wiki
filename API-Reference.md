@@ -3,11 +3,11 @@
 This section provides documentation for the RESTful API. 
 
 # Countries
-[Create](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference#create)
-[List](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference#list)
-[Get](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference#get)
-[Update](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference#update)
-[Remove](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference#remove)
+* [Create](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference#create)
+* [List](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference#list)
+* [Get](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference#get)
+* [Update](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference#update)
+* [Remove](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference#remove)
 
 
 # Regions
