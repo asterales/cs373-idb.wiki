@@ -1,9 +1,9 @@
 # Model Design
 
-# Countries
+# Country
 
-# Languages
+# Language
 
 # Currency
 
-# Regions
+# Region
