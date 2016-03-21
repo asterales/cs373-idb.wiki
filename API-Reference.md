@@ -13,7 +13,7 @@ This section provides documentation for the RESTful API.
 ### Request
 The create method expects a JSON formatted request body following this example format:
 
-       `{
+       {
             "name": "United States of America",
             "lat": 38,
             "lng": -97,
@@ -31,7 +31,7 @@ The create method expects a JSON formatted request body following this example f
                 "CAN",
                 "MEX"
             ]
-        }`
+        }
 
 List
 Get
