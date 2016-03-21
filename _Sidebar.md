@@ -1,6 +1,15 @@
-Home
-Introduction
-RESTful API
-Models
-Tools
-Server Setup
+[Home](https://github.com/asterales/cs373-idb/wiki)
+
+[Introduction](https://github.com/asterales/cs373-idb/wiki/Introduction)
+
+[RESTful API](https://github.com/asterales/cs373-idb/wiki/API-Reference)
+* [Country API Reference](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference)
+* [Region API Reference](https://github.com/asterales/cs373-idb/wiki/Region-API-Reference)
+* [Language API Reference](https://github.com/asterales/cs373-idb/wiki/Language-API-Reference)
+* [Currency API Reference](https://github.com/asterales/cs373-idb/wiki/Currency-API-Reference)
+
+[Models](https://github.com/asterales/cs373-idb/wiki/Models)
+
+[Tools](https://github.com/asterales/cs373-idb/wiki/Tools)
+
+[Setting Up Docker](https://github.com/asterales/cs373-idb/wiki/Setting-up-Docker)
