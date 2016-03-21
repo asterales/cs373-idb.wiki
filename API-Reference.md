@@ -144,8 +144,76 @@ Example JSON response:
 
 
 
-Update
-Remove
+## Update
+### Request
+<table>
+<tr><td>Resource URI</td><td>/country/{country_id}</td></tr>
+<tr><td>Method</td><td>PUT</td></tr>
+</table>
+The update method expects JSON formatted object like the following example:
+         {
+            "name": "United States of America",
+            "lat": 38,
+            "lng": -97,
+            "region": "Americas",
+            "population": 321645000,
+            "languages": [
+                "en"
+            ],
+            "currencies": [
+                "USD",
+                "USN",
+                "USS"
+            ],
+            "borders": [
+                "CAN",
+                "MEX"
+            ]
+        }
+
+### Response
+
+<table>
+<tr><td>Expected Status Code</td><td>201</td></tr>
+<tr><td>Location Header</td><td>/country/{country_id}</td></tr>
+</table>
+Example JSON response:
+
+                {
+                    "id": 2,
+                    "name": "United States of America",
+                    "lat": 38,
+                    "lng": -97,
+                    "population": 321645000,
+                    "region": "Americas",
+                    "languages": [
+                        "en"
+                    ],
+                    "currencies": [
+                        "USD",
+                        "USN",
+                        "USS"
+                    ],
+                    "borders": [
+                        "CAN",
+                        "MEX"
+                    ]
+                }
+
+## Remove
+
+### Request
+<table>
+<tr><td>Resource URI</td><td>/country/{country_id}</td></tr>
+<tr><td>Method</td><td>DELETE</td></tr>
+</table>
+
+### Response
+<table>
+<tr><td>Expected Status Code</td><td>204</td></tr>
+</table>
+
+
 
 # Regions
 Create
