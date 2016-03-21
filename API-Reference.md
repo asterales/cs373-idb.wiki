@@ -4,13 +4,12 @@ This section provides documentation for the RESTful API.
 
 # Countries
 ## Create
+
+### Request
 <table>
 <tr><td>Resource URI</td><td>/country</td></tr>
 <tr><td>Method</td><td>POST</td></tr>
-<tr><td>Expected Status Code</td><td>201</td></tr>
 </table>
-
-### Request
 The create method expects a JSON formatted request body following this example format:
 
        {
@@ -32,6 +31,36 @@ The create method expects a JSON formatted request body following this example f
                 "MEX"
             ]
         }
+
+### Response
+
+<table>
+<tr><td>Expected Status Code</td><td>201</td></tr>
+<tr><td>Location Header</td><td>/country/<country_id></td></tr>
+</table>
+
+The response will be a JSON formatted object following this example format:
+
+                {
+                    "id": 2,
+                    "name": "United States of America",
+                    "lat": 38,
+                    "lng": -97,
+                    "population": 321645000,
+                    "region": "Americas",
+                    "languages": [
+                        "en"
+                    ],
+                    "currencies": [
+                        "USD",
+                        "USN",
+                        "USS"
+                    ],
+                    "borders": [
+                        "CAN",
+                        "MEX"
+                    ]
+                }
 
 List
 Get
