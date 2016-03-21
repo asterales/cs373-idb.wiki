@@ -61,7 +61,21 @@ The response will be a JSON formatted object following this example format:
                     ]
                 }
 
-List
+## List
+### Request
+<table>
+<tr><td>Expected Status Code</td><td>201</td></tr>
+<tr><td>Location Header</td><td>/country</td></tr>
+<tr><td>Optional Parameters</td>
+<td>
+* id (integer)
+* region_id (integer)
+* currency_id (integer)
+* language_id (integer)
+</td>
+</tr>
+</table>
+
 Get
 Update
 Remove
