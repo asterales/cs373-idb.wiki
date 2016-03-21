@@ -1,7 +1,6 @@
-# Countries
-## Create
+# Create
 
-### Request
+## Request
 <table>
 <tr><td>Resource URI</td><td>/country</td></tr>
 <tr><td>Method</td><td>POST</td></tr>
@@ -28,7 +27,7 @@ The create method expects a JSON formatted request body following this example f
             ]
         }
 
-### Response
+## Response
 
 <table>
 <tr><td>Expected Status Code</td><td>201</td></tr>
@@ -57,20 +56,20 @@ Example JSON response:
                     ]
                 }
 
-## List
-### Request
+# List
+## Request
 <table>
 <tr><td>Resource URI</td><td>/country</td></tr>
 <tr><td>Method</td><td>GET</td></tr>
 </table>
-#### Optional Parameters
+### Optional Parameters
 The following optional parameters can be specified to narrow down the list of countries:
 * id (integer)
 * region_id (integer)
 * language_id (integer)
 * currency_id (integer)
 
-### Response
+## Response
 
 <table>
 <tr><td>Expected Status Code</td><td>200</td></tr>
@@ -101,14 +100,14 @@ Example JSON response:
             }
         ]
 
-## Get
-### Request
+# Get
+## Request
 <table>
 <tr><td>Resource URI</td><td>/country/{country_id}</td></tr>
 <tr><td>Method</td><td>GET</td></tr>
 </table>
 
-### Response
+## Response
 
 <table>
 <tr><td>Expected Status Code</td><td>200</td></tr>
@@ -140,8 +139,8 @@ Example JSON response:
 
 
 
-## Update
-### Request
+# Update
+## Request
 <table>
 <tr><td>Resource URI</td><td>/country/{country_id}</td></tr>
 <tr><td>Method</td><td>PUT</td></tr>
@@ -167,7 +166,7 @@ The update method expects JSON formatted object like the following example:
             ]
         }
 
-### Response
+## Response
 
 <table>
 <tr><td>Expected Status Code</td><td>201</td></tr>
@@ -196,15 +195,15 @@ Example JSON response:
                     ]
                 }
 
-## Remove
+# Remove
 
-### Request
+## Request
 <table>
 <tr><td>Resource URI</td><td>/country/{country_id}</td></tr>
 <tr><td>Method</td><td>DELETE</td></tr>
 </table>
 
-### Response
+## Response
 <table>
 <tr><td>Expected Status Code</td><td>204</td></tr>
 </table>
