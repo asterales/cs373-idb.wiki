@@ -80,9 +80,9 @@ Example JSON response:
 <tr><td>Method</td><td>PUT</td></tr>
 </table>
 The update method expects JSON formatted object like the following example:
-         {
+        {
             "name": "Americas",
-        }
+        }  
 
 ## Response
 
