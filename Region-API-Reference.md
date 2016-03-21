@@ -8,7 +8,7 @@
 The create method expects a JSON formatted request body following this example format:
 
        {
-            "name": "Americas",
+            "name": "Americas"
         }
 
 ## Response
@@ -21,7 +21,7 @@ Example JSON response:
 
                 {
                     "id": 2,
-                    "name": "Americas",
+                    "name": "Americas"
                 }
 
 # List
@@ -80,9 +80,10 @@ Example JSON response:
 <tr><td>Method</td><td>PUT</td></tr>
 </table>
 The update method expects JSON formatted object like the following example:
-        {
-            "name": "Americas",
-        }  
+
+`        {
+            "name": "Americas"
+        }  `
 
 ## Response
 
