@@ -146,7 +146,8 @@ Example JSON response:
 <tr><td>Method</td><td>PUT</td></tr>
 </table>
 The update method expects JSON formatted object like the following example:
-         {
+         
+      `{
             "name": "United States of America",
             "lat": 38,
             "lng": -97,
@@ -164,7 +165,7 @@ The update method expects JSON formatted object like the following example:
                 "CAN",
                 "MEX"
             ]
-        }
+        }`
 
 ## Response
 
