@@ -7,7 +7,7 @@ https://getcarina.com/docs/tutorials/develop-a-python-web-application/
 `docker-machine create --driver virtualbox default`  
 `docker-machine ls`
 
-If the machine is stopped,
+If the machine is stopped,  
 `docker-machine start`
 
 When the machine is running
