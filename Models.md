@@ -1,5 +1,7 @@
 # Model Design
 
+[[images/UML.png]]
+
 # Country
 
 # Language
