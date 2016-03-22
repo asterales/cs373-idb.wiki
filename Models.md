@@ -1,6 +1,8 @@
-# Model Design
+# Design
 
 [[images/UML.png]]
+
+# Models
 
 # Country
 
