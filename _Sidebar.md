@@ -2,7 +2,7 @@
 
 **[Introduction](https://github.com/asterales/cs373-idb/wiki/Introduction)**
 
-**[RESTful API](https://github.com/asterales/cs373-idb/wiki/API-Reference)**
+**[RESTful API Reference](https://github.com/asterales/cs373-idb/wiki/API-Reference)**
 * **[Country API Reference](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference)**
 * **[Region API Reference](https://github.com/asterales/cs373-idb/wiki/Region-API-Reference)**
 * **[Language API Reference](https://github.com/asterales/cs373-idb/wiki/Language-API-Reference)**
