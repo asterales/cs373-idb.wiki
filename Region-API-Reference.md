@@ -21,7 +21,13 @@ Example JSON response:
 
                 {
                     "id": 2,
-                    "name": "Americas"
+                    "name": "Americas",
+                    "area": 999999,
+                    "population": 99999,
+                    "subregions": 4,
+                    "countries": 5,
+                    "languages": 10,
+                    "currencies": 10
                 }
 
 # List
@@ -42,11 +48,23 @@ Example JSON response:
         [
             {
                 "id": 1,
-                "name": "Americas"
+                "name": "Americas",
+                "area": 999999,
+                "population": 99999,
+                "subregions": 4,
+                "countries": 5,
+                "languages": 10,
+                "currencies": 10
             },
             {
                 "id": 2,
-                "name": "Asia"
+                "name": "Asia",
+                "area": 999999,
+                "population": 99999,
+                "subregions": 4,
+                "countries": 5,
+                "languages": 10,
+                "currencies": 10
             }
         ]
 
@@ -67,7 +85,13 @@ Example JSON response:
 
             {
                 "id": 2,
-                "name": "Asia"
+                "name": "Asia",
+                "area": 999999,
+                "population": 99999,
+                "subregions": 4,
+                "countries": 5,
+                "languages": 10,
+                "currencies": 10
             }
 
 
@@ -95,7 +119,13 @@ Example JSON response:
 
             {
                 "id": 2,
-                "name": "Asia"
+                "name": "Asia",
+                "area": 999999,
+                "population": 99999,
+                "subregions": 4,
+                "countries": 5,
+                "languages": 10,
+                "currencies": 10
             }
 
 # Remove
