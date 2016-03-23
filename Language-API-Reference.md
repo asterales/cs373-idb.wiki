@@ -8,7 +8,8 @@
 The create method expects a JSON formatted request body following this example format:
 
 `        {
-            "name": "en"
+            "iso": "en",
+            "name": English
         }  `
 
 ## Response
@@ -21,7 +22,11 @@ Example JSON response:
 
                 {
                     "id": 2,
-                    "name": "en"
+                    "iso": "en",
+                    "name": "English",
+                    "countries": 1,
+                    "regions": 1,
+                    "subregion": 1
                 }
 
 # List
@@ -42,11 +47,19 @@ Example JSON response:
         [
             {
                 "id": 1,
-                "name": "en"
+                "iso": "en",
+                "name": "English",
+                "countries": 1,
+                "regions": 1,
+                "subregion": 1
             },
             {
                 "id": 2,
-                "name": "fr"
+                "iso": "sp",
+                "name": "Spanish",
+                "countries": 1,
+                "regions": 1,
+                "subregion": 1
             }
         ]
 
@@ -66,8 +79,12 @@ Example JSON response:
 Example JSON response:
 
             {
-                "id": 2,
-                "name": "fr"
+                "id": 1,
+                "iso": "en",
+                "name": "English",
+                "countries": 1,
+                "regions": 1,
+                "subregion": 1
             }
 
 
@@ -82,7 +99,8 @@ Example JSON response:
 The update method expects JSON formatted object like the following example:
 
 `        {
-            "name": "en"
+            "iso": "en",
+            "name": "English"
         }  `
 
 ## Response
@@ -94,8 +112,12 @@ The update method expects JSON formatted object like the following example:
 Example JSON response:
 
             {
-                "id": 2,
-                "name": "en"
+                "id": 1,
+                "iso": "en",
+                "name": "English",
+                "countries": 1,
+                "regions": 1,
+                "subregion": 1
             }
 
 # Remove
