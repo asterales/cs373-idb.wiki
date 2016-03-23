@@ -8,7 +8,8 @@
 The create method expects a JSON formatted request body following this example format:
 
 `        {
-            "name": "USD"
+            "code": "USD",
+            "name": "US Dollar"
         }  `
 
 ## Response
@@ -20,8 +21,12 @@ The create method expects a JSON formatted request body following this example f
 Example JSON response:
 
                 {
-                    "id": 2,
-                    "name": "USD"
+                    "id": 1,
+                    "code": "USD",
+                    "name": "US Dollar",
+                    "countries": 1,
+                    "regions": 1,
+                    "subregions": 1
                 }
 
 # List
@@ -41,12 +46,20 @@ Example JSON response:
 
         [
             {
-                "id": 1,
-                "name": "USD"
+                    "id": 1,
+                    "code": "USD",
+                    "name": "US Dollar",
+                    "countries": 1,
+                    "regions": 1,
+                    "subregions": 1
             },
             {
-                "id": 2,
-                "name": "USS"
+                    "id": 2,
+                    "code": "NOR",
+                    "name": "Norway Kroner",
+                    "countries": 1,
+                    "regions": 1,
+                    "subregions": 1
             }
         ]
 
@@ -66,8 +79,12 @@ Example JSON response:
 Example JSON response:
 
             {
-                "id": 2,
-                "name": "USD"
+                    "id": 1,
+                    "code": "USD",
+                    "name": "US Dollar",
+                    "countries": 1,
+                    "regions": 1,
+                    "subregions": 1
             }
 
 
@@ -82,7 +99,8 @@ Example JSON response:
 The update method expects JSON formatted object like the following example:
 
 `        {
-            "name": "USD"
+            "code": "USD",
+            "name": "US Dollar"
         }  `
 
 ## Response
@@ -94,8 +112,12 @@ The update method expects JSON formatted object like the following example:
 Example JSON response:
 
             {
-                "id": 2,
-                "name": "USD"
+                    "id": 1,
+                    "code": "USD",
+                    "name": "US Dollar",
+                    "countries": 1,
+                    "regions": 1,
+                    "subregions": 1
             }
 
 # Remove
