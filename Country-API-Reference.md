@@ -14,6 +14,7 @@ The create method expects a JSON formatted request body following this example f
             "region": "Americas",
             "population": 321645000,
             "capital": "Washington, DC",
+            "area": 999999,
             "languages": [
                 "en"
             ],
@@ -41,6 +42,7 @@ Example JSON response:
                     "name": "United States of America",
                     "lat": 38,
                     "lng": -97,
+                    "area": 999999,
                     "population": 321645000,
                     "region": "Americas",
                     "capital": "Washington, DC",
@@ -85,7 +87,8 @@ Example JSON response:
                 "name": "United States of America",
                 "lat": 38,
                 "lng": -97,
-                "region": "Americas",
+                "region": "Americas", 
+                "area": 999999,    
                 "population": 321645000,
                 "capital": "Washington, DC",
                 "languages": [
@@ -124,6 +127,7 @@ Example JSON response:
                 "lat": 38,
                 "lng": -97,
                 "region": "Americas",
+                "area": 999999,
                 "population": 321645000,
                 "capital": "Washington, DC",
                 "languages": [
@@ -156,6 +160,7 @@ The update method expects JSON formatted object like the following example:
             "lat": 38,
             "lng": -97,
             "region": "Americas",
+            "area": 999999,
             "population": 321645000,
             "capital": "Washington, DC",
             "languages": [
@@ -185,6 +190,7 @@ Example JSON response:
                     "name": "United States of America",
                     "lat": 38,
                     "lng": -97,
+                    "area": 999999,
                     "population": 321645000,
                     "region": "Americas",
                     "capital": "Washington, DC",
