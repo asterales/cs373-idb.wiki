@@ -104,13 +104,13 @@ respective languages, currencies, and borders
     )    
 
     country_currency = Table('country_currency', Base.metadata,    
-	Column('id', Integer, primary_key=True),    
-	Column('country_id', Integer, ForeignKey('Countries.id')),    
-	Column('currency_id', Integer, ForeignKey('Currencies.id'))    
+        Column('id', Integer, primary_key=True),    
+        Column('country_id', Integer, ForeignKey('Countries.id')),    
+        Column('currency_id', Integer, ForeignKey('Currencies.id'))    
     )    
 
     country_border = Table('country_border', Base.metadata,     
-	Column('id', Integer, primary_key=True),     
-	Column('country_id', Integer, ForeignKey('Countries.id')),      
-	Column('border_id', Integer, ForeignKey('Borders.id'))     
+        Column('id', Integer, primary_key=True),     
+        Column('country_id', Integer, ForeignKey('Countries.id')),      
+        Column('border_id', Integer, ForeignKey('Borders.id'))     
     )     
