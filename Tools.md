@@ -1,5 +1,6 @@
 # Front-End
 * Bootstrap - used for the website design
+* AngularJS
 
 # Back-End
 * Python
