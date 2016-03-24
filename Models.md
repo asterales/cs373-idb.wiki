@@ -19,7 +19,7 @@ We want to provide as much relevant information about countries as we can to our
   * population [Population of the country]
 
 ### Relationships:
-  * One-to-many:    
+  * One-to-Many:    
     * Region
     * Subregion
 
@@ -40,7 +40,8 @@ The Country model acts as the base of all of the information. Everything stems f
 
 ### Relationships:
   * Many-to-Many:
-    * Country
+    * Country [using association table: country_language]
+
 
 This model is to store all of the languages we find in the API we are using.
 
@@ -52,12 +53,64 @@ This model is to store all of the languages we find in the API we are using.
 
 ### Relationships:
   * Many-to-Many:
-    * Country
+    * Country [using association table: country_currency]
 
-This model is to keep track of the different types of currencies used world wide, also gotten from the API we are using.
-
-# Region
-
-# Subregion
+This model is used to keep track of the different types of currencies used world wide, also gotten from the API we are using.
 
 # Border
+### Attributes:
+  * id [Unique id for the bordering country, primary key]
+  * name [Name of the bordering country]
+
+### Relationships:
+  * Many-to-Many:
+    * Country [using association table: country_border]
+
+This model keeps track of all of the countries that could be bordering other countries.
+
+# Region
+### Attributes:
+  * id [Unique id for the region, primary key]
+  * name [Name of the region]
+
+### Relationships:
+  * One-to-Many:
+    * Country
+
+This model is used to store all of the regions that countries are apart of.
+
+# Subregion
+### Attributes:
+  * id [Unique id for the subregion, primary key]
+  * name [Name of the subregion]
+
+### Relationships:
+  * One-to-Many:
+    * Country
+
+This model is used to store all of the subregions that make up a region. As of right now don't have a relationship between regions and subregions because you can already find that relationship through the relationship that both have with the country, but it might be something we add in at a later phase.
+
+# Association Tables:
+Association tables to show the relationship between countries and their 
+respective languages, currencies, and borders
+
+###Attributes:
+  * Foreign keys to the country id and the language, currency, or border id    
+
+    country_language = Table('country_language', Base.metadata,
+	Column('id', Integer, primary_key=True), 
+	Column('country_id', Integer, ForeignKey('Countries.id')), 
+	Column('language_id', Integer, ForeignKey('Languages.id'))
+    )
+
+    country_currency = Table('country_currency', Base.metadata,
+	Column('id', Integer, primary_key=True),
+	Column('country_id', Integer, ForeignKey('Countries.id')), 
+	Column('currency_id', Integer, ForeignKey('Currencies.id'))
+    )
+
+    country_border = Table('country_border', Base.metadata,
+	Column('id', Integer, primary_key=True),
+	Column('country_id', Integer, ForeignKey('Countries.id')), 
+	Column('border_id', Integer, ForeignKey('Borders.id'))
+    )
