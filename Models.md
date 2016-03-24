@@ -98,9 +98,9 @@ respective languages, currencies, and borders
   * Foreign keys to the country id and the language, currency, or border id    
 
     country_language = Table('country_language', Base.metadata,
-	Column('id', Integer, primary_key=True), 
-	Column('country_id', Integer, ForeignKey('Countries.id')), 
-	Column('language_id', Integer, ForeignKey('Languages.id'))
+        Column('id', Integer, primary_key=True), 
+        Column('country_id', Integer, ForeignKey('Countries.id')), 
+        Column('language_id', Integer, ForeignKey('Languages.id'))
     )
 
     country_currency = Table('country_currency', Base.metadata,
