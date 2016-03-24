@@ -2,8 +2,6 @@
 ## Project Name
 ### Internet Country Database
 
-See it at [sweography.me](sweography.me)
-
 ## Group
 ### SWEography:
 * Nathan Bain
