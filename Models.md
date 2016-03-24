@@ -91,26 +91,26 @@ This model is used to store all of the regions that countries are apart of.
 This model is used to store all of the subregions that make up a region. As of right now don't have a relationship between regions and subregions because you can already find that relationship through the relationship that both have with the country, but it might be something we add in at a later phase.
 
 # Association Tables:
-Association tables to show the relationship between countries and their 
-respective languages, currencies, and borders
-
 ###Attributes:
-  * Foreign keys to the country id and the language, currency, or border id    
+  * Foreign keys to the country id and the language, currency, or border id
 
-    country_language = Table('country_language', Base.metadata,
-        Column('id', Integer, primary_key=True), 
-        Column('country_id', Integer, ForeignKey('Countries.id')), 
-        Column('language_id', Integer, ForeignKey('Languages.id'))
-    )
+Association tables to show the relationship between countries and their 
+respective languages, currencies, and borders    
 
-    country_currency = Table('country_currency', Base.metadata,
-	Column('id', Integer, primary_key=True),
-	Column('country_id', Integer, ForeignKey('Countries.id')), 
-	Column('currency_id', Integer, ForeignKey('Currencies.id'))
-    )
+    country_language = Table('country_language', Base.metadata,    
+        Column('id', Integer, primary_key=True),     
+        Column('country_id', Integer, ForeignKey('Countries.id')),     
+        Column('language_id', Integer, ForeignKey('Languages.id'))    
+    )    
 
-    country_border = Table('country_border', Base.metadata,
-	Column('id', Integer, primary_key=True),
-	Column('country_id', Integer, ForeignKey('Countries.id')), 
-	Column('border_id', Integer, ForeignKey('Borders.id'))
-    )
+    country_currency = Table('country_currency', Base.metadata,    
+	Column('id', Integer, primary_key=True),    
+	Column('country_id', Integer, ForeignKey('Countries.id')),    
+	Column('currency_id', Integer, ForeignKey('Currencies.id'))    
+    )    
+
+    country_border = Table('country_border', Base.metadata,     
+	Column('id', Integer, primary_key=True),     
+	Column('country_id', Integer, ForeignKey('Countries.id')),      
+	Column('border_id', Integer, ForeignKey('Borders.id'))     
+    )     
