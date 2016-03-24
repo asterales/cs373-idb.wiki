@@ -94,7 +94,7 @@ This model is used to store all of the subregions that make up a region. As of r
 ###Attributes:
   * Foreign keys to the country id and the language, currency, or border id
 
-Association tables to show the relationship between countries and their 
+Association tables used to show the relationship between countries and their 
 respective languages, currencies, and borders    
 
     country_language = Table('country_language', Base.metadata,    
