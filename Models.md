@@ -23,9 +23,38 @@ We want to provide as much relevant information about countries as we can to our
     * Region
     * Subregion
 
+  * Many-to-many:
+    * Language
+    * Currency
+    * Border
+
+The three many-to-many relationships each make use of a corresponding association table (country_language, country_currency, country_border) to keep track of all of the different pairings. We set up these many-to-many relationships since several countries can share any or all of these categories and inversely, each of these categories can belong to many countries.
+
+The Country model acts as the base of all of the information. Everything stems from this model and can be linked back to it. 
+
 # Language
+### Attributes:
+  * id [Unique id for the language, primary key]
+  * name [Name of the language]
+  * iso_code [The ISO 639-1 Code for the language]
+
+### Relationships:
+  * Many-to-Many:
+    * Country
+
+This model is to store all of the languages we find in the API we are using.
 
 # Currency
+### Attributes:
+  * id [Unique id for the currency, primary key]
+  * name [Name of the currency]
+  * code [The currency code]
+
+### Relationships:
+  * Many-to-Many:
+    * Country
+
+This model is to keep track of the different types of currencies used world wide, also gotten from the API we are using.
 
 # Region
 
