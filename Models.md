@@ -8,6 +8,7 @@ We want to provide as much relevant information about countries as we can to our
 
 # Country
 ### Attributes:
+    * id [Unique id for the country]
 
 # Language
 
