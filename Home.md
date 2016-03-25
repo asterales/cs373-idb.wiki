@@ -3,7 +3,7 @@
 Internet Country Database
 
 ## SWEography.me
-[Visit the site](http://www.sweography.me)
+[Visit the site](http://sweography.me)
 
 
 ## Group
