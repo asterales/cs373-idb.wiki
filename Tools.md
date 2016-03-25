@@ -7,7 +7,10 @@ AngularJS is the JavaScript framework used to create some of the dynamic functio
 
 # Back-End
 ## Flask
-Flask is the Python microframework that we used to create our web application. Flask primarily handled the website's page routing and page rendering using templates written in a combination of 
+Flask is, as described on its website, "a microframework for Python based on Werkzeug, Jinja 2 and good intentions." A combination of Python and Flask was used to create our actual web application. Flask primarily handled the website's page routing and page rendering using templates.
+
+### Jinja2
+Jinja2 is a templating language designed for Python and was used in combination with HTML to create the templates used to render our webpages. 
 
 ## SQLAlchemy
 
@@ -18,4 +21,3 @@ We included the flask-googlemaps module to integrate customized maps from Google
 ## Resources to Eventually Incorporate
 Flags API for flag images to put on the country pages.
 http://www.geognos.com/geo/en/world-countries-API.html
-
