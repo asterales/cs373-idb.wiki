@@ -5,6 +5,8 @@ Bootstrap is the HTML, CSS, and JavaScript framework used to build the GUI of th
 ## AngularJS
 AngularJS is the JavaScript framework used to create some of the dynamic functionality of the website. For Phase I, AngularJS was used to implement attribute sorting and page linking on our model tables.
 
+
+
 # Back-End
 ## Flask
 Flask is, as described on its website, "a microframework for Python based on Werkzeug, Jinja 2 and good intentions." A combination of Python and Flask was used to create our actual web application. Flask primarily handled the website's page routing and page rendering. 
@@ -13,6 +15,8 @@ Flask is, as described on its website, "a microframework for Python based on Wer
 Pages were rendered based on HTML templates with Jinja2, a templating language for Python. Jinja2 allowed for the execution of control statements and loops for automated rendering of pages and links using data stored in Python loops. Jinja2 also allowed for template inheritance, allowing for easy reuse of webpage components, namely the navigation bar.
 
 ## SQLAlchemy
+
+
 
 # Embedding Media Services
 ## Google Maps
