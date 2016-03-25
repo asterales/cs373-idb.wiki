@@ -15,8 +15,17 @@ Flask is, as described on its website, "a microframework for Python based on Wer
 Pages were rendered based on HTML templates with Jinja2, a templating language for Python. Jinja2 allowed for the execution of control statements and loops for automated rendering of pages and links using data stored in Python loops. Jinja2 also allowed for template inheritance, allowing for easy reuse of webpage components, namely the navigation bar.
 
 ## SQLAlchemy
+All data models were made with SQLAlchemy, a SQL toolkit and Object Relational Mapper for Python. SQLAlchemy allowed for the quick set up of models for our database without any of the hassle of having to use SQL syntax. It also allows for efficient and high-performing database access. For example, querying our database is as easy as:
+     
+    db.session.query(Currencies).filter_by(id=1).first()
 
+Defining a model is simple as defining a Python class and naming the attributes you want the table to have:
 
+    class SubRegions(Base):
+        __tablename__ = 'SubRegions'
+        
+        id = Column(Integer, primary_key=True)
+        name = Column(String(255))
 
 # Embedding Media Services
 ## Google Maps
