@@ -12,9 +12,6 @@ Flask is, as described on its website, "a microframework for Python based on Wer
 ###Jinja2
 Pages were rendered based on HTML templates with Jinja2, a templating language for Python. Jinja2 allowed for the execution of control statements and loops for automated rendering of pages and links using data stored in Python loops. Jinja2 also allowed for template inheritance, allowing for easy reuse of webpage components, namely the navigation bar.
 
-### Jinja2
-Jinja2 is a templating language designed for Python and was used in combination with HTML to create the templates used to render our webpages. 
-
 ## SQLAlchemy
 
 # Embedding Media Services
