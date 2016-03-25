@@ -1,6 +1,8 @@
 # Front-End
-* Bootstrap - used for the website design
-* AngularJS
+## Bootstrap
+Bootstrap is the HTML, CSS, and JavaScript framework used to build the GUI of the website. The navigation bar and panels were created using example components provided on Bootstrap's own website. Much of the layout and responsive elements of the website was customized using Bootstrap's grid system and provided CSS classes.
+
+## AngularJS
 
 # Back-End
 * Python
@@ -8,6 +10,8 @@
 * SQLalchemy
 
 # Embedding Media Services
+* Google Maps
+
 
 Flag API
 http://www.geognos.com/geo/en/world-countries-API.html
