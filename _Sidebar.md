@@ -13,4 +13,4 @@
 
 **[Tools](https://github.com/asterales/cs373-idb/wiki/Tools)**
 
-**[Setting Up Docker](https://github.com/asterales/cs373-idb/wiki/Setting-up-Docker)**
+**[Setting Up Docker](https://github.com/asterales/cs373-idb/wiki/Hosting:-Server-Set-Up)**
