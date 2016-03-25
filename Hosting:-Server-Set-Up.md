@@ -12,10 +12,10 @@ We used two Carina clusters on which to host our website: one for the master bra
 build_dev:    
     source docker_source/dev/docker.env && make build    
 
- build:    
+`build:    
      docker build -t nathanbain314/sweography_app app     
      docker push nathanbain314/sweography_app    
      docker build -t nathanbain314/sweography_lb lb    
      docker push nathanbain314/sweography_lb    
      docker-compose --file docker-compose-prod.yml up -d    
-     docker port sweography_lb 80    `
+     docker port sweography_lb 80`
