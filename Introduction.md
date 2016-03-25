@@ -1,4 +1,4 @@
-[[images/water-world2]]
+[[images/water-world2.jpg]]
 # What is the problem?
 Finding detailed information about countries can be difficult. Sure, you might be able to search for a specific country and figure out its size, population, the language most spoken there, etc., and for some people, this may be all they want. But, what about those people who want to know more? They might want to see all the currencies that a country deals with or how many countries share a specific type of currency. Maybe they just want to see where the country, or region the country resides in, is on an interactive map?    
 Internet Country Database aims to help these people who want to know more. It helps people find whatever they may be wanting to know about a specific country and in the process will show them how interconnected that country is with others. Countries are more interconnected than you might think!
