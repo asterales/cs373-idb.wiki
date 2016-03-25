@@ -8,10 +8,8 @@ We used two Carina clusters on which to host our website: one for the master bra
 
 `build_master:   
     source docker_source/master/docker.env && make build    
-  
 build_dev:    
     source docker_source/dev/docker.env && make build    
-
 build:    
      docker build -t nathanbain314/sweography_app app     
      docker push nathanbain314/sweography_app    
