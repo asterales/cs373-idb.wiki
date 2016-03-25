@@ -1,6 +1,8 @@
 # Introduction
 
-This section provides documentation for the RESTful API. 
+This section provides documentation for the RESTful API. If a request body is needed, it should be in JSON format. Upon success, each API endpoint returns a response body in JSON format with one of the following status codes: 200 (OK), 201 (Created), 204 (No Content).
+
+[API Documentation on Apiary](http://docs.icdb.apiary.io/)
 
 # Countries
 * [Create](https://github.com/asterales/cs373-idb/wiki/Country-API-Reference#create)
