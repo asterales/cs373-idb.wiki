@@ -36,6 +36,11 @@ Example JSON response:
 <tr><td>Resource URI</td><td>/region</td></tr>
 <tr><td>Method</td><td>GET</td></tr>
 </table>
+### Optional Parameters
+The following optional parameters can be specified to narrow down the list of countries:
+* subregion_id (integer)
+* language_id (integer)
+* currency_id (integer)
 
 ## Response
 
