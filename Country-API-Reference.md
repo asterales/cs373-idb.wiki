@@ -147,6 +147,7 @@ Example JSON response:
                       "subregion": "North America"
                     }
         ]
+}
 
 # Get
 ## Request
