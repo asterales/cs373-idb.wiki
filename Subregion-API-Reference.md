@@ -48,7 +48,7 @@ The following optional parameters can be specified to narrow down the list of co
 
 Example JSON response:
 
-        [
+        {"subregions":[
             {
                  "id": 1,
                  "name": "North America",
@@ -65,7 +65,7 @@ Example JSON response:
                  "countries": 1,
                  "currencies": 1    
             }
-        ]
+        ]}
 
 # Get
 ## Request
