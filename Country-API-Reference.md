@@ -250,27 +250,48 @@ The update method expects JSON formatted object like the following example:
 Example JSON response:
 
                 {
-                    "id": 2,
-                    "name": "United States of America",
-                    "lat": 38,
-                    "lng": -97,
-                    "area": 999999,
-                    "population": 321645000,
-                    "region": "Americas",
-                    "capital": "Washington, DC",
-                    "languages": [
-                        "en"
-                    ],
-                    "currencies": [
-                        "USD",
-                        "USN",
-                        "USS"
-                    ],
-                    "borders": [
-                        "CAN",
-                        "MEX"
-                    ]
-                }
+                      "area": "1000",
+                      "borders": [
+                        {
+                          "id": 1,
+                          "name": "MEX"
+                        }
+                      ],
+                      "capital": "Washington, DC",
+                      "currencies": [
+                        {
+                          "code": "CAN",
+                          "id": 1,
+                          "name": null,
+                          "unicode": null
+                        },
+                        {
+                          "code": "USD",
+                          "id": 2,
+                          "name": null,
+                          "unicode": null
+                        }
+                      ],
+                      "id": "2",
+                      "languages": [
+                        {
+                          "id": 1,
+                          "iso_code": "en",
+                          "name": null
+                        },
+                        {
+                          "id": 2,
+                          "iso_code": "fr",
+                          "name": null
+                        }
+                      ],
+                      "lat": "38",
+                      "lng": "-97",
+                      "name": "United States",
+                      "population": "321645000",
+                      "region": "Americas",
+                      "subregion": "North America"
+                    }
 
 # Remove
 
