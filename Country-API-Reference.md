@@ -37,95 +37,48 @@ The create method expects a JSON formatted request body following this example f
 </table>
 Example JSON response:
 
-                                    {
-                      "countries": [
+                  {
+                      "area": "1000",
+                      "borders": [
                         {
-                          "area": "1000",
-                          "borders": [
-                            {
-                              "id": 1,
-                              "name": "MEX"
-                            }
-                          ],
-                          "capital": "Montreal",
-                          "currencies": [
-                            {
-                              "code": "CAN",
-                              "id": 1,
-                              "name": null,
-                              "unicode": null
-                            },
-                            {
-                              "code": "USD",
-                              "id": 2,
-                              "name": null,
-                              "unicode": null
-                            }
-                          ],
-                          "id": "1",
-                          "languages": [
-                            {
-                              "id": 1,
-                              "iso_code": "en",
-                              "name": null
-                            },
-                            {
-                              "id": 2,
-                              "iso_code": "fr",
-                              "name": null
-                            }
-                          ],
-                          "lat": "38",
-                          "lng": "-97",
-                          "name": "Canada",
-                          "population": "321645000",
-                          "region": "Americas",
-                          "subregion": "North America"
+                          "id": 1,
+                          "name": "MEX"
+                        }
+                      ],
+                      "capital": "Washington, DC",
+                      "currencies": [
+                        {
+                          "code": "CAN",
+                          "id": 1,
+                          "name": null,
+                          "unicode": null
                         },
                         {
-                          "area": "1000",
-                          "borders": [
-                            {
-                              "id": 1,
-                              "name": "MEX"
-                            }
-                          ],
-                          "capital": "Washington, DC",
-                          "currencies": [
-                            {
-                              "code": "CAN",
-                              "id": 1,
-                              "name": null,
-                              "unicode": null
-                            },
-                            {
-                              "code": "USD",
-                              "id": 2,
-                              "name": null,
-                              "unicode": null
-                            }
-                          ],
-                          "id": "2",
-                          "languages": [
-                            {
-                              "id": 1,
-                              "iso_code": "en",
-                              "name": null
-                            },
-                            {
-                              "id": 2,
-                              "iso_code": "fr",
-                              "name": null
-                            }
-                          ],
-                          "lat": "38",
-                          "lng": "-97",
-                          "name": "United States",
-                          "population": "321645000",
-                          "region": "Americas",
-                          "subregion": "North America"
+                          "code": "USD",
+                          "id": 2,
+                          "name": null,
+                          "unicode": null
                         }
-                      ]
+                      ],
+                      "id": "2",
+                      "languages": [
+                        {
+                          "id": 1,
+                          "iso_code": "en",
+                          "name": null
+                        },
+                        {
+                          "id": 2,
+                          "iso_code": "fr",
+                          "name": null
+                        }
+                      ],
+                      "lat": "38",
+                      "lng": "-97",
+                      "name": "United States",
+                      "population": "321645000",
+                      "region": "Americas",
+                      "subregion": "North America"
                     }
 
 # List
@@ -149,96 +102,49 @@ The following optional parameters can be specified to narrow down the list of co
 
 Example JSON response:
 
-         [
-                                {
-                      "countries": [
+         {"countries": [
+                   {
+                      "area": "1000",
+                      "borders": [
                         {
-                          "area": "1000",
-                          "borders": [
-                            {
-                              "id": 1,
-                              "name": "MEX"
-                            }
-                          ],
-                          "capital": "Montreal",
-                          "currencies": [
-                            {
-                              "code": "CAN",
-                              "id": 1,
-                              "name": null,
-                              "unicode": null
-                            },
-                            {
-                              "code": "USD",
-                              "id": 2,
-                              "name": null,
-                              "unicode": null
-                            }
-                          ],
-                          "id": "1",
-                          "languages": [
-                            {
-                              "id": 1,
-                              "iso_code": "en",
-                              "name": null
-                            },
-                            {
-                              "id": 2,
-                              "iso_code": "fr",
-                              "name": null
-                            }
-                          ],
-                          "lat": "38",
-                          "lng": "-97",
-                          "name": "Canada",
-                          "population": "321645000",
-                          "region": "Americas",
-                          "subregion": "North America"
+                          "id": 1,
+                          "name": "MEX"
+                        }
+                      ],
+                      "capital": "Washington, DC",
+                      "currencies": [
+                        {
+                          "code": "CAN",
+                          "id": 1,
+                          "name": null,
+                          "unicode": null
                         },
                         {
-                          "area": "1000",
-                          "borders": [
-                            {
-                              "id": 1,
-                              "name": "MEX"
-                            }
-                          ],
-                          "capital": "Washington, DC",
-                          "currencies": [
-                            {
-                              "code": "CAN",
-                              "id": 1,
-                              "name": null,
-                              "unicode": null
-                            },
-                            {
-                              "code": "USD",
-                              "id": 2,
-                              "name": null,
-                              "unicode": null
-                            }
-                          ],
-                          "id": "2",
-                          "languages": [
-                            {
-                              "id": 1,
-                              "iso_code": "en",
-                              "name": null
-                            },
-                            {
-                              "id": 2,
-                              "iso_code": "fr",
-                              "name": null
-                            }
-                          ],
-                          "lat": "38",
-                          "lng": "-97",
-                          "name": "United States",
-                          "population": "321645000",
-                          "region": "Americas",
-                          "subregion": "North America"
+                          "code": "USD",
+                          "id": 2,
+                          "name": null,
+                          "unicode": null
                         }
-                      ]
+                      ],
+                      "id": "2",
+                      "languages": [
+                        {
+                          "id": 1,
+                          "iso_code": "en",
+                          "name": null
+                        },
+                        {
+                          "id": 2,
+                          "iso_code": "fr",
+                          "name": null
+                        }
+                      ],
+                      "lat": "38",
+                      "lng": "-97",
+                      "name": "United States",
+                      "population": "321645000",
+                      "region": "Americas",
+                      "subregion": "North America"
                     }
         ]
 
@@ -257,95 +163,48 @@ Example JSON response:
 
 Example JSON response:
 
-                                  {
-                      "countries": [
+                  {
+                      "area": "1000",
+                      "borders": [
                         {
-                          "area": "1000",
-                          "borders": [
-                            {
-                              "id": 1,
-                              "name": "MEX"
-                            }
-                          ],
-                          "capital": "Montreal",
-                          "currencies": [
-                            {
-                              "code": "CAN",
-                              "id": 1,
-                              "name": null,
-                              "unicode": null
-                            },
-                            {
-                              "code": "USD",
-                              "id": 2,
-                              "name": null,
-                              "unicode": null
-                            }
-                          ],
-                          "id": "1",
-                          "languages": [
-                            {
-                              "id": 1,
-                              "iso_code": "en",
-                              "name": null
-                            },
-                            {
-                              "id": 2,
-                              "iso_code": "fr",
-                              "name": null
-                            }
-                          ],
-                          "lat": "38",
-                          "lng": "-97",
-                          "name": "Canada",
-                          "population": "321645000",
-                          "region": "Americas",
-                          "subregion": "North America"
+                          "id": 1,
+                          "name": "MEX"
+                        }
+                      ],
+                      "capital": "Washington, DC",
+                      "currencies": [
+                        {
+                          "code": "CAN",
+                          "id": 1,
+                          "name": null,
+                          "unicode": null
                         },
                         {
-                          "area": "1000",
-                          "borders": [
-                            {
-                              "id": 1,
-                              "name": "MEX"
-                            }
-                          ],
-                          "capital": "Washington, DC",
-                          "currencies": [
-                            {
-                              "code": "CAN",
-                              "id": 1,
-                              "name": null,
-                              "unicode": null
-                            },
-                            {
-                              "code": "USD",
-                              "id": 2,
-                              "name": null,
-                              "unicode": null
-                            }
-                          ],
-                          "id": "2",
-                          "languages": [
-                            {
-                              "id": 1,
-                              "iso_code": "en",
-                              "name": null
-                            },
-                            {
-                              "id": 2,
-                              "iso_code": "fr",
-                              "name": null
-                            }
-                          ],
-                          "lat": "38",
-                          "lng": "-97",
-                          "name": "United States",
-                          "population": "321645000",
-                          "region": "Americas",
-                          "subregion": "North America"
+                          "code": "USD",
+                          "id": 2,
+                          "name": null,
+                          "unicode": null
                         }
-                      ]
+                      ],
+                      "id": "2",
+                      "languages": [
+                        {
+                          "id": 1,
+                          "iso_code": "en",
+                          "name": null
+                        },
+                        {
+                          "id": 2,
+                          "iso_code": "fr",
+                          "name": null
+                        }
+                      ],
+                      "lat": "38",
+                      "lng": "-97",
+                      "name": "United States",
+                      "population": "321645000",
+                      "region": "Americas",
+                      "subregion": "North America"
                     }
 
 
@@ -359,96 +218,28 @@ Example JSON response:
 </table>
 The update method expects JSON formatted object like the following example:
          
-      `                    {
-                      "countries": [
-                        {
-                          "area": "1000",
-                          "borders": [
-                            {
-                              "id": 1,
-                              "name": "MEX"
-                            }
-                          ],
-                          "capital": "Montreal",
-                          "currencies": [
-                            {
-                              "code": "CAN",
-                              "id": 1,
-                              "name": null,
-                              "unicode": null
-                            },
-                            {
-                              "code": "USD",
-                              "id": 2,
-                              "name": null,
-                              "unicode": null
-                            }
-                          ],
-                          "id": "1",
-                          "languages": [
-                            {
-                              "id": 1,
-                              "iso_code": "en",
-                              "name": null
-                            },
-                            {
-                              "id": 2,
-                              "iso_code": "fr",
-                              "name": null
-                            }
-                          ],
-                          "lat": "38",
-                          "lng": "-97",
-                          "name": "Canada",
-                          "population": "321645000",
-                          "region": "Americas",
-                          "subregion": "North America"
-                        },
-                        {
-                          "area": "1000",
-                          "borders": [
-                            {
-                              "id": 1,
-                              "name": "MEX"
-                            }
-                          ],
-                          "capital": "Washington, DC",
-                          "currencies": [
-                            {
-                              "code": "CAN",
-                              "id": 1,
-                              "name": null,
-                              "unicode": null
-                            },
-                            {
-                              "code": "USD",
-                              "id": 2,
-                              "name": null,
-                              "unicode": null
-                            }
-                          ],
-                          "id": "2",
-                          "languages": [
-                            {
-                              "id": 1,
-                              "iso_code": "en",
-                              "name": null
-                            },
-                            {
-                              "id": 2,
-                              "iso_code": "fr",
-                              "name": null
-                            }
-                          ],
-                          "lat": "38",
-                          "lng": "-97",
-                          "name": "United States",
-                          "population": "321645000",
-                          "region": "Americas",
-                          "subregion": "North America"
-                        }
-                      ]
-                    }`
+      `          {
+                    "id": 2,
+                    "name": "United States of America",
+                    "lat": 38,
+                    "lng": -97,
+                    "area": 999999,
+                    "population": 321645000,
+                    "region": "Americas",
+                    "capital": "Washington, DC",
+                    "languages": [
+                        "en"
+                    ],
+                    "currencies": [
+                        "USD",
+                        "USN",
+                        "USS"
+                    ],
+                    "borders": [
+                        "CAN",
+                        "MEX"
+                    ]
+                }`
 
 ## Response
 
