@@ -50,7 +50,7 @@ The following optional parameters can be specified to narrow down the list of co
 
 Example JSON response:
 
-        [
+        {"regions":[
             {
                 "id": 1,
                 "name": "Americas",
@@ -71,7 +71,7 @@ Example JSON response:
                 "languages": 10,
                 "currencies": 10
             }
-        ]
+        ]}
 
 # Get
 ## Request
