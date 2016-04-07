@@ -48,7 +48,7 @@ The following optional parameters can be specified to narrow down the list of co
 
 Example JSON response:
 
-        [
+        {"languages":[
             {
                 "id": 1,
                 "iso": "en",
@@ -65,7 +65,7 @@ Example JSON response:
                 "regions": 1,
                 "subregion": 1
             }
-        ]
+        ]}
 
 # Get
 ## Request
