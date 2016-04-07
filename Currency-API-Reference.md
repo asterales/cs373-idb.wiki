@@ -48,7 +48,7 @@ The following optional parameters can be specified to narrow down the list of co
 
 Example JSON response:
 
-        [
+        {"currencies":[
             {
                     "id": 1,
                     "code": "USD",
@@ -65,7 +65,7 @@ Example JSON response:
                     "regions": 1,
                     "subregions": 1
             }
-        ]
+        ]}
 
 # Get
 ## Request
