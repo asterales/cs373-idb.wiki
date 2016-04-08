@@ -1,20 +1,21 @@
 # Front-End
-## Bootstrap
+## [Bootstrap](http://getbootstrap.com/)
 We used Bootstrap, a HTML, CSS, and JavaScript framework, to build the GUI of the website. The navigation bar and panels and their responsive behaviors were implemented using example components provided on Bootstrap's own website. Much of the layout of the website was customized using Bootstrap's grid system and provided CSS classes.
 
-## AngularJS
-AngularJS is the JavaScript framework used to create some of the dynamic functionality of the website. For Phase I, AngularJS was used to implement attribute sorting and page linking on our model tables.
+## [AngularJS](https://angularjs.org/)
+AngularJS is the JavaScript framework used to create some of the dynamic functionality of the website. For Phase I, AngularJS was used to implement attribute sorting and page linking on our model tables and adjust the dimensions of the page info panels to match the height of the map panels.
 
-
+#### [dirPagination](https://github.com/michaelbromley/angularUtils/tree/master/src/directives/pagination)
+We used the AngularJS module dirPagination to implement pagination on our tables in Phase II. It conveniently splits up our table into pages while preserving our sorting functionality and provides a set of customizable, ready-to-use control buttons. It is easy to use and does not require the need to write extra controllers.
 
 # Back-End
-## Flask
-Flask is, as described on its website, "a microframework for Python based on Werkzeug, Jinja 2 and good intentions." A combination of Python and Flask was used to create our actual web application. Flask primarily handled the website's page routing and page rendering. 
+## [Flask](http://flask.pocoo.org/)
+Flask is, as described on its website, "a microframework for Python based on Werkzeug, Jinja 2 and good intentions." A combination of Python and Flask was used to create our actual web application. Flask primarily handled the website's page routing and page rendering. We also created our API using a Flask Blueprint object which is registered with our application as an extension of the application itself. 
 
-###Jinja2
+###[Jinja2](http://jinja.pocoo.org/docs/dev/)
 Pages were rendered based on HTML templates with Jinja2, a templating language for Python. Jinja2 allowed for the execution of control statements and loops for automated rendering of pages and links using data stored in Python loops. Jinja2 also allowed for template inheritance, allowing for easy reuse of webpage components, namely the navigation bar.
 
-## SQLAlchemy
+## [SQLAlchemy](http://www.sqlalchemy.org/)
 All data models were made with SQLAlchemy, a SQL toolkit and Object Relational Mapper for Python. SQLAlchemy allowed for the quick set up of models for our database without any of the hassle of having to use SQL syntax. It also allows for efficient and high-performing database access. For example, querying our database is as easy as:
      
     db.session.query(Currencies).filter_by(id=1).first()
@@ -28,8 +29,8 @@ Defining a model is simple as defining a Python class and naming the attributes 
         name = Column(String(255))
 
 # Embedding Media Services
-## Google Maps
-We included the flask-googlemaps module to integrate customized maps from Google Maps into our countries, regions, and subregions pages based on latitude and longitudinal data. These maps are fully interactive, allowing for zooming and view repositioning.
+## [Google Maps](https://github.com/rochacbruno/Flask-GoogleMaps)
+We included the flask-googlemaps module to integrate customized maps from Google Maps into our individual pages. The customizable parts of these maps include the centering of the map, zoom level, the addition of markers and customization of the markers to different colors or include images. We centered our maps based on latitude and longitude data from a page's relevant countries. Relevant countries are also marked on the maps of our individual subregion, language, and currency pages. These maps are fully interactive, allowing for zooming and view repositioning.
 
 ## Resources to Eventually Incorporate
 Flags API for flag images to put on the country pages.
