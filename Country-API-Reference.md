@@ -89,10 +89,10 @@ Example JSON response:
 </table>
 ### Optional Parameters
 The following optional parameters can be specified to narrow down the list of countries:
-* id (integer)
-* region_id (integer)
-* language_id (integer)
-* currency_id (integer)
+* id (integer) - returns country with the specified  id
+* region_id (integer) - returns countries within the specified region
+* language_id (integer) - returns countries which speak the specified language
+* currency_id (integer) - returns countries which use the specified currency
 
 ## Response
 
