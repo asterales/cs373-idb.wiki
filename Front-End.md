@@ -1,6 +1,3 @@
-## Routing
-Our front-end's routing system is based in flask
-
 ## User Interface
 Our User Interface is mostly comprised of vanilla HTML, CSS, and Bootstrap. The html pages are based off the base.html file that contains the nav bar and inherits the style.css file in app/static/css, which contains information for the background image and other base styles. The navbar is a slightly modified bootstrap navbar, which has mobile support and collapses in a hamburger button menu for small screens. It also included a search bar that we hidden for now, since we don't have a search feature implemented at the moment. All our main pages have the base.html inherited, so the navbar and background consistently show up on each screen. 
 ### Representing Static Content
