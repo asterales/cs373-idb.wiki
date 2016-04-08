@@ -17,7 +17,9 @@ build:
      docker build -t nathanbain314/sweography_app app     
      docker push nathanbain314/sweography_app    
      docker build -t nathanbain314/sweography_lb lb    
-     docker push nathanbain314/sweography_lb    
+     docker push nathanbain314/sweography_lb  
+     docker build -t nathanbain314/sweography_db db   
+     docker push nathanbain314/sweography_db   
      docker-compose --file docker-compose-prod.yml up -d    
      docker port sweography_lb 80
 ```
