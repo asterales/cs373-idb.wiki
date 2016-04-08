@@ -37,8 +37,8 @@ Example JSON response:
 </table>
 ### Optional Parameters
 The following optional parameters can be specified to narrow down the list of countries:
-* subregion_id (integer)
-* region_id (integer)
+* subregion_id (integer) - filters currencies for being used in the specified subregion
+* region_id (integer) - filters currencies for being used in the specified region
 
 ## Response
 
