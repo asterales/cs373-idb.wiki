@@ -28,7 +28,17 @@ and to handle dynamically generated pages:
 
 where the argument is the last part of the url.
 
-We also created our API using a Flask Blueprint object which similar to a Flask application object but is not an application. Flask's Blueprint object, as the name suggests, blueprints various operations that can be added to an application to extend its functionality.
+We also created our API using a Flask Blueprint object which similar to a Flask application object, for example:
+
+    sweography_api = Blueprint('sweography_api', __name__, url_prefix='/api/v1')
+
+    @sweography_api.route('/country', methods=['POST'])
+    def createCountry():
+        ...
+
+but is not an application. Flask's Blueprint object, as the name suggests, blueprints various operations that can be added to an application to extend its functionality. All that needs to be done is register it:
+
+    app.register_blueprint(api.sweography_api)
 
 ###[Jinja2](http://jinja.pocoo.org/docs/dev/)
 Pages were rendered based on HTML templates with Jinja2, a templating language for Python. Jinja2 allowed for the execution of control statements and loops for automated rendering of pages and links using data stored in Python loops. Jinja2 also allowed for template inheritance, allowing for easy reuse of webpage components, namely the navigation bar.
