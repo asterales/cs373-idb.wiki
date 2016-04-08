@@ -6,14 +6,29 @@ We used Bootstrap, a HTML, CSS, and JavaScript framework, to build the GUI of th
 AngularJS is the JavaScript framework used to create some of the dynamic functionality of the website. For Phase I, AngularJS was used to implement attribute sorting and page linking on our model tables and adjust the dimensions of the page info panels to match the height of the map panels.
 
 #### [dirPagination](https://github.com/michaelbromley/angularUtils/tree/master/src/directives/pagination)
-We used the AngularJS module dirPagination to implement pagination on our tables in Phase II. It conveniently splits up our table into pages while preserving our sorting functionality and provides a set of customizable, ready-to-use control buttons. It is easy to use and does not require the need to write extra controllers.
+We used the AngularJS module dirPagination to implement pagination on our tables in Phase II. It conveniently splits up our table into pages while preserving our sorting functionality and provides a set of customizable, ready-to-use control buttons. It is easy to use and does not require the need to write extra controllers. 
 
 # Back-End
 ## [Python] (https://www.python.org/)
 Python is the high level, dynamic, interpreted language that we used to write most of our application. Python supports various programming paradigms - object oriented, imperative, functional, procedural - and utilizes a dynamic type system, automatic memory management, and a large library that can be extended with packages registered with [PyPI](https://pypi.python.org/pypi) (Python Package Index). Python was designed for readability and clarity and can be used for scripting purposes which can be used as an extension to programs written in other languages.
 
 ## [Flask](http://flask.pocoo.org/)
-Flask is, as described on its website, "a microframework for Python based on Werkzeug, Jinja 2 and good intentions." A combination of Python and Flask was used to create our actual web application. Flask primarily handled the website's page routing and page rendering with the use of Python decorators that conveniently incorporated our page handling functions into the app itself. We also created our API using a Flask Blueprint object which similar to a Flask application object but is not an application. Flask's Blueprint object, as the name suggests, blueprints various operations that can be added to an application to extend its functionality.
+Flask is, as described on its website, "a microframework for Python based on Werkzeug, Jinja 2 and good intentions." A combination of Python and Flask was used to create our actual web application. Flask primarily handled the website's page routing and page rendering with the use of Python decorators that conveniently incorporated our page handling functions into the app itself. For example:
+
+    @app.route("/")
+    @app.route("/index")
+    def index():
+        return render_template("index.html")
+
+and to handle dynamically generated pages:
+
+    @app.route("/regions/<region>")
+    def region_page(region):
+        ...
+
+where the argument is the last part of the url.
+
+We also created our API using a Flask Blueprint object which similar to a Flask application object but is not an application. Flask's Blueprint object, as the name suggests, blueprints various operations that can be added to an application to extend its functionality.
 
 ###[Jinja2](http://jinja.pocoo.org/docs/dev/)
 Pages were rendered based on HTML templates with Jinja2, a templating language for Python. Jinja2 allowed for the execution of control statements and loops for automated rendering of pages and links using data stored in Python loops. Jinja2 also allowed for template inheritance, allowing for easy reuse of webpage components, namely the navigation bar.
