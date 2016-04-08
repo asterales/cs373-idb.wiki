@@ -28,7 +28,7 @@ and to handle dynamically generated pages:
 
 where the argument is the last part of the url.
 
-We also created our API using a Flask Blueprint object which similar to a Flask application object, for example:
+We also created our API using a Flask Blueprint object which similar to a Flask application object, for example from api.py:
 
     sweography_api = Blueprint('sweography_api', __name__, url_prefix='/api/v1')
 
@@ -36,7 +36,7 @@ We also created our API using a Flask Blueprint object which similar to a Flask 
     def createCountry():
         ...
 
-but is not an application. Flask's Blueprint object, as the name suggests, blueprints various operations that can be added to an application to extend its functionality. All that needs to be done is register it:
+but is not an application. Flask's Blueprint object, as the name suggests, blueprints various operations that can be added to an application to extend its functionality. All that needs to be done is register it as is done in app.py:
 
     app.register_blueprint(api.sweography_api)
 
