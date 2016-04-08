@@ -38,9 +38,9 @@ Example JSON response:
 </table>
 ### Optional Parameters
 The following optional parameters can be specified to narrow down the list of countries:
-* subregion_id (integer)
-* language_id (integer)
-* currency_id (integer)
+* subregion_id (integer) - filters for regions that contain the specified subregion
+* language_id (integer) - filters for languages that speak the specified language
+* currency_id (integer) - filters for currencies that use the specified currency
 
 ## Response
 
