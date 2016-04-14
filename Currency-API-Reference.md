@@ -16,7 +16,7 @@ The create method expects a JSON formatted request body following this example f
 
 <table>
 <tr><td>Expected Status Code</td><td>201</td></tr>
-<tr><td>Location Header</td><td>/currency/{currency_id}</td></tr>
+<tr><td>Location Header</td><td>api/v1/currency/{currency_id}</td></tr>
 </table>
 Example JSON response:
 
@@ -32,7 +32,7 @@ Example JSON response:
 # List
 ## Request
 <table>
-<tr><td>Resource URI</td><td>/currency</td></tr>
+<tr><td>Resource URI</td><td>/api/v1/currency</td></tr>
 <tr><td>Method</td><td>GET</td></tr>
 </table>
 ### Optional Parameters
@@ -70,7 +70,7 @@ Example JSON response:
 # Get
 ## Request
 <table>
-<tr><td>Resource URI</td><td>/currency/{currency_id}</td></tr>
+<tr><td>Resource URI</td><td>/api/v1/currency/{currency_id}</td></tr>
 <tr><td>Method</td><td>GET</td></tr>
 </table>
 
@@ -97,7 +97,7 @@ Example JSON response:
 # Update
 ## Request
 <table>
-<tr><td>Resource URI</td><td>/currency/{currency_id}</td></tr>
+<tr><td>Resource URI</td><td>/api/v1/currency/{currency_id}</td></tr>
 <tr><td>Method</td><td>PUT</td></tr>
 </table>
 The update method expects JSON formatted object like the following example:
@@ -111,7 +111,7 @@ The update method expects JSON formatted object like the following example:
 
 <table>
 <tr><td>Expected Status Code</td><td>201</td></tr>
-<tr><td>Location Header</td><td>/currency/{currency_id}</td></tr>
+<tr><td>Location Header</td><td>/api/v1/currency/{currency_id}</td></tr>
 </table>
 Example JSON response:
 
@@ -128,7 +128,7 @@ Example JSON response:
 
 ## Request
 <table>
-<tr><td>Resource URI</td><td>/currency/{currency_id}</td></tr>
+<tr><td>Resource URI</td><td>/api/v1/currency/{currency_id}</td></tr>
 <tr><td>Method</td><td>DELETE</td></tr>
 </table>
 
