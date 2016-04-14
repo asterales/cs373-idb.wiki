@@ -16,7 +16,7 @@ The create method expects a JSON formatted request body following this example f
 
 <table>
 <tr><td>Expected Status Code</td><td>201</td></tr>
-<tr><td>Location Header</td><td>api/v1/currency/{currency_id}</td></tr>
+<tr><td>Location Header</td><td>/api/v1/currency/{currency_id}</td></tr>
 </table>
 Example JSON response:
 
