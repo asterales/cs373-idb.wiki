@@ -1,70 +1,80 @@
 # User Stories
+
+[PlanITpoker Room](http://www.planitpoker.com/board/#/room/d8567797b51040a39d0c9d05e24fa181)
+
 ## Story 1
-Story:
+Adding basic search capabilities
 
-Estimate:
+**Estimate:** 8 hrs
 
-Actual:
+**Actual:**
 
 ## Story 2
-Story:
+Adding Contextualized search
 
-Estimate:
+**Estimate:** 8 hrs
 
-Actual:
+**Actual:**
 
 ## Story 3
-Story:
+Update API docs with correct url. 
 
-Estimate:
+**Estimate:** 1 hr
 
-Actual:
+**Actual:**
 
 ## Story 4
-Story:
+Researching/planning what to do with Swewar's API
 
-Estimate:
+**Estimate:** 1 hr
 
-Actual:
+**Actual:**
 
 ## Story 5
-Story:
+Actually creating something that uses Swewar's API
 
-Estimate:
+**Estimate:** 5 hrs
 
-Actual:
+**Actual:**
 
 ## Story 6
-Story:
+Implementing Swewars into our website
 
-Estimate:
+**Estimate:** 2 hrs
 
-Actual:
+**Actual:**
 
 ## Story 7
-Story:
+Creating presentation
 
-Estimate:
+**Estimate:** 3 hrs
 
-Actual:
+**Actual:**
 
 ## Story 8
-Story:
+Doing the critiques
 
-Estimate:
+**Estimate:** 1 hr
 
-Actual:
+**Actual:**
 
 ## Story 9
-Story:
+Technical report/update the wiki
 
-Estimate:
+**Estimate:** 2 hrs
 
-Actual:
+**Actual:**
 
 ## Story 10
-Story:
+Clean up website/Make any additional changes
 
-Estimate:
+**Estimate:** 2 hrs
 
-Actual:
+**Actual:**
+
+## Story 11
+Turn in everything. (uploading to website, check if everything's working, fill out JSON)
+
+**Estimate:** 0.5 hrs
+
+**Actual:**
