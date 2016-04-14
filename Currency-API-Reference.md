@@ -2,7 +2,7 @@
 
 ## Request
 <table>
-<tr><td>Resource URI</td><td>/currency</td></tr>
+<tr><td>Resource URI</td><td>/api/v1/currency</td></tr>
 <tr><td>Method</td><td>POST</td></tr>
 </table>
 The create method expects a JSON formatted request body following this example format:
