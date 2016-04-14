@@ -16,3 +16,5 @@
 **[Tools](https://github.com/asterales/cs373-idb/wiki/Tools)**
 
 **[Hosting: Server Set Up](https://github.com/asterales/cs373-idb/wiki/Hosting:-Server-Set-Up)**
+
+**[Planning Poker](https://github.com/asterales/cs373-idb/wiki/Planning-Poker)**
