@@ -1,9 +1,8 @@
+# User Stories
+
 For Phase III of our project.
 
 [PlanITpoker Room](http://www.planitpoker.com/board/#/room/d8567797b51040a39d0c9d05e24fa181)
-
-
-# User Stories
 
 ## Story 1
 Adding basic search capabilities
