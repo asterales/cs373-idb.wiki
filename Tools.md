@@ -41,7 +41,20 @@ but is not an application. Flask's Blueprint object, as the name suggests, bluep
     app.register_blueprint(api.sweography_api)
 
 ###[Jinja2](http://jinja.pocoo.org/docs/dev/)
-Pages were rendered based on HTML templates with Jinja2, a templating language for Python. Jinja2 allowed for the execution of control statements and loops for automated rendering of pages and links using data stored in Python loops. Jinja2 also allowed for template inheritance, allowing for easy reuse of webpage components, namely the navigation bar.
+Pages were rendered based on HTML templates with Jinja2, a templating language for Python. Jinja2 allowed for the execution of control statements and loops for automated rendering of pages and links using data stored in Python loops. Jinja2 also allowed for template inheritance, allowing for easy reuse of webpage components, namely the navigation bar. Python variables and function calls would be contained in "{{...}}" brackets. For example, displaying the title of the page for individual countries:
+
+    <h1 class="page-header"><strong>{{ country["name"] }}</strong></h1>
+
+Jinja2 also allowed for control statements, which made listing information quick and easy with a Python containers:
+
+    {% for lang in country["languages"] %}
+         <li><a href = "{{ url_for('language_page', language=lang.id)}}">{{ lang.name }}</a></li>
+    {% endfor %}
+
+In addition to making a template for Python data, Jinja2 also allowed works with specifying html classes:
+
+    <div class="panel {{ panel_styles["languages"] }}">
+
 
 ## [SQLAlchemy](http://www.sqlalchemy.org/)
 All data models were made with SQLAlchemy, a SQL toolkit and Object Relational Mapper for Python. SQLAlchemy allowed for the quick set up of models for our database without any of the hassle of having to use SQL syntax. It also allows for efficient and high-performing database access. For example, querying our database is as easy as:
