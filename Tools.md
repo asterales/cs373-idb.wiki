@@ -45,14 +45,10 @@ Pages were rendered based on HTML templates with Jinja2, a templating language f
 
     <h1 class="page-header"><strong>{{ country["name"] }}</strong></h1>
 
-or calling a Flask function to create links:
-
-    <li><a href = "{{ url_for('language_page', language=lang.id)}}">{{ lang.name }}</a></li>
-
 Jinja2 also allowed for control statements, which made listing information quick and easy with a Python containers:
 
     {% for lang in country["languages"] %}
-         ....
+         <li><a href = "{{ url_for('language_page', language=lang.id)}}">{{ lang.name }}</a></li>
     {% endfor %}
 
 In addition to making a template for Python data, Jinja2 also allowed works with specifying html classes:
