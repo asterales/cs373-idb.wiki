@@ -3,7 +3,7 @@
 We used Bootstrap, a HTML, CSS, and JavaScript framework, to build the GUI of the website. The navigation bar and panels and their responsive behaviors were implemented using example components provided on Bootstrap's own website. Much of the layout of the website was customized using Bootstrap's grid system and provided CSS classes.
 
 ## [AngularJS](https://angularjs.org/)
-AngularJS is the JavaScript framework used to create some of the dynamic functionality of the website. For Phase I, AngularJS was used to implement attribute sorting and page linking on our model tables and adjust the dimensions of the page info panels to match the height of the map panels. In Phase III, AngularJS was used to implement search capabilities.
+AngularJS is the JavaScript framework used to create some of the dynamic functionality of the website. For Phase I, AngularJS was used to implement attribute sorting and page linking on our model tables and adjust the dimensions of the page info panels to match the height of the map panels. AngularJS was also used to handle table pagination in Phase II and to implement search capabilities in Phase III.
 
 #### [dirPagination](https://github.com/michaelbromley/angularUtils/tree/master/src/directives/pagination)
 We used the AngularJS module dirPagination to implement pagination on our tables in Phase II. It conveniently splits up our table into pages while preserving our sorting functionality and provides a set of customizable, ready-to-use control buttons. It is easy to use and does not require the need to write extra controllers. 
