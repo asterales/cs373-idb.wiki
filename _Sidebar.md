@@ -9,6 +9,8 @@
 * **[Language API Reference](https://github.com/asterales/cs373-idb/wiki/Language-API-Reference)**
 * **[Currency API Reference](https://github.com/asterales/cs373-idb/wiki/Currency-API-Reference)**
 
+**[Search](https://github.com/asterales/cs373-idb/wiki/Search)
+
 **[Models](https://github.com/asterales/cs373-idb/wiki/Models)**
 
 **[Front End](https://github.com/asterales/cs373-idb/wiki/Front-End)**
