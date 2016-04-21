@@ -59,9 +59,9 @@ In addition to making a template for Python data, Jinja2 also allowed works with
 ## [SQLAlchemy](http://www.sqlalchemy.org/)
 All data models were made with SQLAlchemy, a SQL toolkit and Object Relational Mapper for Python. SQLAlchemy allowed for the quick set up of models for our database without any of the hassle of having to use SQL syntax. It also allows for efficient and high-performing database access. For example, querying our database is as easy as:
      
-    db.session.query(Currencies).filter_by(id=1).first()
+    db.session.query(Regions).filter(Regions.name==data["region"]).first()
 
-Defining a model is simple as defining a Python class and naming the attributes you want the table to have:
+Defining a model is as simple as defining a Python class and naming the attributes you want the table to have:
 
     class SubRegions(Base):
         __tablename__ = 'SubRegions'
