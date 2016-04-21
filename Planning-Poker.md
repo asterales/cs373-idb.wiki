@@ -30,49 +30,49 @@ Researching/planning what to do with Swewar's API
 
 **Estimated time:** 1 hr
 
-**Actual time:**
+**Actual time:** In progress
 
 ## Story 5
 Actually creating something that uses Swewar's API
 
 **Estimated time:** 5 hrs
 
-**Actual time:**
+**Actual time:** In progress
 
 ## Story 6
 Implementing Swewars into our website
 
 **Estimated time:** 2 hrs
 
-**Actual time:**
+**Actual time:** In progress
 
 ## Story 7
 Creating presentation
 
 **Estimated time:** 3 hrs
 
-**Actual time:**
+**Actual time:** In progress
 
 ## Story 8
 Doing the critiques
 
 **Estimated time:** 1 hr
 
-**Actual time:**
+**Actual time:** In progress
 
 ## Story 9
 Technical report/update the wiki
 
 **Estimated time:** 2 hrs
 
-**Actual time:**
+**Actual time:** In progress
 
 ## Story 10
 Clean up website/Make any additional changes
 
 **Estimated time:** 2 hrs
 
-**Actual time:**
+**Actual time:** In progress
 
 ## Story 11
 Turn in everything. (uploading to website, check if everything's working, fill out JSON)
