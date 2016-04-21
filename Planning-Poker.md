@@ -7,76 +7,76 @@ For Phase III of our project.
 ## Story 1
 Adding basic search capabilities
 
-**Estimate:** 8 hrs
+**Estimated time:** 8 hrs
 
-**Actual:**
+**Actual time:** 3 hrs
 
 ## Story 2
 Adding Contextualized search
 
-**Estimate:** 8 hrs
+**Estimated time:** 8 hrs
 
-**Actual:**
+**Actual time:** 20 hrs
 
 ## Story 3
 Update API docs with correct url. 
 
-**Estimate:** 1 hr
+**Estimated time:** 1 hr
 
-**Actual:**
+**Actual time:** 1 hr
 
 ## Story 4
 Researching/planning what to do with Swewar's API
 
-**Estimate:** 1 hr
+**Estimated time:** 1 hr
 
-**Actual:**
+**Actual time:**
 
 ## Story 5
 Actually creating something that uses Swewar's API
 
-**Estimate:** 5 hrs
+**Estimated time:** 5 hrs
 
-**Actual:**
+**Actual time:**
 
 ## Story 6
 Implementing Swewars into our website
 
-**Estimate:** 2 hrs
+**Estimated time:** 2 hrs
 
-**Actual:**
+**Actual time:**
 
 ## Story 7
 Creating presentation
 
-**Estimate:** 3 hrs
+**Estimated time:** 3 hrs
 
-**Actual:**
+**Actual time:**
 
 ## Story 8
 Doing the critiques
 
-**Estimate:** 1 hr
+**Estimated time:** 1 hr
 
-**Actual:**
+**Actual time:**
 
 ## Story 9
 Technical report/update the wiki
 
-**Estimate:** 2 hrs
+**Estimated time:** 2 hrs
 
-**Actual:**
+**Actual time:**
 
 ## Story 10
 Clean up website/Make any additional changes
 
-**Estimate:** 2 hrs
+**Estimated time:** 2 hrs
 
-**Actual:**
+**Actual time:**
 
 ## Story 11
 Turn in everything. (uploading to website, check if everything's working, fill out JSON)
 
-**Estimate:** 0.5 hrs
+**Estimated time:** 0.5 hrs
 
-**Actual:** 4329823 hours
+**Actual time:** 4329823 hours
