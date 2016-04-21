@@ -73,7 +73,8 @@ Defining a model is simple as defining a Python class and naming the attributes 
 ## [Google Maps](https://github.com/rochacbruno/Flask-GoogleMaps)
 We included the flask-googlemaps module to integrate customized maps from Google Maps into our individual pages. The customizable parts of these maps include the centering of the map, zoom level, the addition of markers and customization of the markers to different colors or include images. We centered our maps based on latitude and longitude data from a page's relevant countries. Relevant countries are also marked on the maps of our individual subregion, language, and currency pages. These maps are fully interactive, allowing for zooming and view repositioning. One way of adding maps includes constructing the map directly in the Jinja2 HTML template with data passed from Flask, for example:
 
-    {{googlemap("country_map", lat=country["lat"], lng=country["lng"], zoom=3,   style="height:400px;width:100%;margin:0", markers=[(country["lat"], country["lng"])])}}
+    {{googlemap("country_map", lat=country["lat"], lng=country["lng"], zoom=3,   
+    style="height:400px;width:100%;margin:0", markers=[(country["lat"], country["lng"])])}}
 
 ## Resources to Eventually Incorporate
 Flags API for flag images to put on the country pages.
