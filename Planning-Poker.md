@@ -5,14 +5,16 @@ For Phase III of our project.
 [PlanITpoker Room](http://www.planitpoker.com/board/#/room/d8567797b51040a39d0c9d05e24fa181)
 
 ## Story 1 - Adding basic search capabilities
-
+First we plan to get a basic search function working that will look through the database return some sort of search result.
+Further description of implementation is here: https://github.com/asterales/cs373-idb/wiki/Search
 
 **Estimated time:** 8 hrs
 
 **Actual time:** 3 hrs
 
 ## Story 2 - Adding Contextualized search
-
+This is about adding the contextualized search and getting and/or search results working and making sure the results of the search are properly refined/filtered.
+Further description of implementation is here: https://github.com/asterales/cs373-idb/wiki/Search
 
 **Estimated time:** 8 hrs
 
