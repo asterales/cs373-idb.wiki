@@ -32,17 +32,17 @@ We set aside time to research and plan what we wanted to do with the other group
 
 **Estimated time:** 1 hr
 
-**Actual time:** In progress
+**Actual time:** 1.5 hrs
 
 ## Story 5 - Creating something that uses Swewars's API
-
+We plan to make a Javascript app that will take data from the Swewars API and create multiple choice quiz using the star wars data/attributes.
 
 **Estimated time:** 5 hrs
 
 **Actual time:** In progress
 
 ## Story 6 - Implementing Swewars into our website
-
+Making sure the HTML of the page interfaces with the Javascript app  
 
 **Estimated time:** 2 hrs
 
@@ -81,4 +81,4 @@ This part includes pushing the new website to carina, checking that all parts of
 
 **Estimated time:** 0.5 hrs
 
-**Actual time:** 4329823 hours
+**Actual time:** 0.5 hrs
