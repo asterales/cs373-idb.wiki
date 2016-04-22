@@ -10,3 +10,5 @@ Any query that returns is suitable for the “or” query.
 
 ##Search Page
 Our html uses angular to print out and order the results of the search. It checks the Boolean to decide whether or not to print the item from the array and then sorts it based on the total count. In order to print the marking HTML in the results, it uses ng-bind-html and a function to trust the HTML we want to print. 
+
+The results page shows a loading spinner until the data is loaded. If there are no results, then a "No Results Found" message appears to the user.
