@@ -49,14 +49,14 @@ Making sure the HTML of the page interfaces with the Javascript app
 **Actual time:** In progress
 
 ## Story 7 - Creating presentation
-
+We need to make a presentation, so far we don't know what we will use for the presentation.
 
 **Estimated time:** 3 hrs
 
 **Actual time:** In progress
 
 ## Story 8 - Doing the critiques
-
+As part of the presentation, we need to critique our website along with the Swewars website.
 
 **Estimated time:** 1 hr
 
